@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Muddy Acres: get stuck in!</title>
-<meta name="description" content="Plough it, sow it, harvest it. Build up your own British farm in Muddy Acres, a free farming game.">
+<title>Muddy Acres: learn how real farming works</title>
+<meta name="description" content="Test the soil, plough, sow, feed and harvest. Learn how real farming works as you build up your own British farm.">
 <meta name="theme-color" content="#5fb0e4">
 <!-- APP STORE: on release day also uncomment the next line, which adds Apple's own banner in Safari
 <meta name="apple-itunes-app" content="app-id=6854867469">
@@ -13,8 +13,8 @@
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Muddy Acres">
-<meta property="og:title" content="Muddy Acres: get stuck in!">
-<meta property="og:description" content="Plough it, sow it, harvest it. Build up your own British farm.">
+<meta property="og:title" content="Muddy Acres: learn how real farming works">
+<meta property="og:description" content="Test the soil, plough, sow, feed and harvest. Learn how real farming works as you build up your own British farm.">
 <meta property="og:url" content="https://samueldavidrichards-glitch.github.io/muddyacres/play/">
 <meta property="og:image" content="https://samueldavidrichards-glitch.github.io/muddyacres/play/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -28,7 +28,7 @@
 @font-face{font-family:Fig;font-weight:700;src:url(figtree-latin-700-normal.woff2);font-display:swap}
 *{box-sizing:border-box;margin:0}
 html{background:#3c6b2c}
-body{min-height:100svh;font:500 17px/1.5 Fig,system-ui,sans-serif;color:#22301f;background:linear-gradient(#5fb0e4,#a9d9ef 46%,#ffe9b0 78%,#477d33 78.2%,#3c6b2c);display:grid;place-items:center;padding:20px 20px calc(24px + env(safe-area-inset-bottom))}
+body{min-height:100svh;font:500 17px/1.5 Fig,system-ui,sans-serif;color:#22301f;background:linear-gradient(#5fb0e4,#a9d9ef 46%,#ffe9b0 74%,#477d33 74.2%,#3c6b2c);display:grid;place-items:center;padding:20px 20px calc(24px + env(safe-area-inset-bottom))}
 main{display:grid;gap:18px;justify-items:center;text-align:center;width:100%;max-width:420px}
 h1,.go,.soon{font-family:Lilita,Fig,sans-serif;font-weight:400}
 h1{font-size:54px;line-height:.9;color:#fff6d8;-webkit-text-stroke:9px #22301f;paint-order:stroke;text-shadow:0 6px 0 #22301f;transform:rotate(-3deg);padding:6px}
@@ -36,7 +36,7 @@ h1{font-size:54px;line-height:.9;color:#fff6d8;-webkit-text-stroke:9px #22301f;p
 video{display:block;width:100%;height:100%;object-fit:cover}
 #snd{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);min-height:48px;padding:0 22px;border:0;border-radius:24px;background:#fff6d8;color:#22301f;font:700 17px Fig,sans-serif;white-space:nowrap;cursor:pointer}
 .act{display:grid;gap:10px;justify-items:center;width:100%;color:#fff6d8}
-.soon{font-size:27px;line-height:1.1;color:#fff6d8}
+.soon{-webkit-text-stroke:6px #22301f;paint-order:stroke;font-size:27px;line-height:1.1;color:#fff6d8}
 .go{display:grid;place-items:center;width:100%;min-height:62px;border-radius:20px;background:#ff8a1f;color:#22301f;font-size:25px;text-decoration:none;box-shadow:0 6px 0 #22301f}
 .sm{font-size:15px}
 a{color:#fff6d8}
@@ -49,13 +49,14 @@ a{color:#fff6d8}
 <main>
 <h1>Muddy<br>Acres</h1>
 <div class="film">
-<video id="v" src="muddy-acres.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video advert for Muddy Acres: ploughing, sowing, harvesting, hitting a boulder, a growing farmyard and village, and winning the yearly show"></video>
+<video id="v" src="muddy-acres.mp4?v=2" poster="poster.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Video advert for Muddy Acres: how wheat is grown, step by step, from testing the soil, ploughing and sowing to feeding the crop, harvest and changing crops each year"></video>
 <button id="snd" type="button">Play with sound</button>
 </div>
 <div class="act">
 <p class="soon" id="soon">Coming soon to iPhone</p>
 <a class="go" id="ios" hidden>Get it on the App Store</a>
 <a class="go" id="android" hidden>Get it on Google Play</a>
+<p class="sm">Learn how real farming works, from the soil to the harvest.</p>
 <p class="sm">Free to play. Contains adverts and optional purchases.</p>
 <p class="sm"><a href="../">About the game</a> &nbsp; <a href="../privacy.html">Privacy policy</a></p>
 </div>
